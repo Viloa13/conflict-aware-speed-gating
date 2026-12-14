@@ -1,0 +1,229 @@
+{
+  "seed": 93001,
+  "count": 22,
+  "mix": "straight",
+  "tau": 1.0,
+  "vehicles": [
+    {
+      "id": "cav_5",
+      "type": "cav",
+      "depart": 1.7,
+      "origin": "s2c",
+      "lane": "s2c_1",
+      "exit": "c2n",
+      "direction": "s",
+      "speed_factor": 1.1635028941534296
+    },
+    {
+      "id": "hv_0",
+      "type": "cav",
+      "depart": 5.6,
+      "origin": "n2c",
+      "lane": "n2c_0",
+      "exit": "c2w",
+      "direction": "r",
+      "speed_factor": 1.0982186574953525
+    },
+    {
+      "id": "cav_6",
+      "type": "cav",
+      "depart": 5.9,
+      "origin": "s2c",
+      "lane": "s2c_1",
+      "exit": "c2w",
+      "direction": "l",
+      "speed_factor": 0.8977203730038061
+    },
+    {
+      "id": "hv_6",
+      "type": "cav",
+      "depart": 6.4,
+      "origin": "e2c",
+      "lane": "e2c_1",
+      "exit": "c2w",
+      "direction": "s",
+      "speed_factor": 0.9058994417787976
+    },
+    {
+      "id": "cav_7",
+      "type": "cav",
+      "depart": 8.5,
+      "origin": "e2c",
+      "lane": "e2c_1",
+      "exit": "c2s",
+      "direction": "l",
+      "speed_factor": 0.9547350146155951
+    },
+    {
+      "id": "cav_1",
+      "type": "cav",
+      "depart": 9.6,
+      "origin": "w2c",
+      "lane": "w2c_0",
+      "exit": "c2e",
+      "direction": "s",
+      "speed_factor": 0.9721912453178748
+    },
+    {
+      "id": "cav_3",
+      "type": "cav",
+      "depart": 11.0,
+      "origin": "w2c",
+      "lane": "w2c_1",
+      "exit": "c2e",
+      "direction": "s",
+      "speed_factor": 1.1876002268548638
+    },
+    {
+      "id": "cav_0",
+      "type": "cav",
+      "depart": 17.1,
+      "origin": "n2c",
+      "lane": "n2c_1",
+      "exit": "c2s",
+      "direction": "s",
+      "speed_factor": 0.8807507214277946
+    },
+    {
+      "id": "cav_10",
+      "type": "cav",
+      "depart": 19.3,
+      "origin": "e2c",
+      "lane": "e2c_1",
+      "exit": "c2w",
+      "direction": "s",
+      "speed_factor": 0.9937993911784004
+    },
+    {
+      "id": "hv_4",
+      "type": "hv_normal",
+      "depart": 24.7,
+      "origin": "n2c",
+      "lane": "n2c_1",
+      "exit": "c2s",
+      "direction": "s",
+      "speed_factor": 1.0243670797919633
+    },
+    {
+      "id": "cav_12",
+      "type": "cav",
+      "depart": 26.7,
+      "origin": "n2c",
+      "lane": "n2c_1",
+      "exit": "c2s",
+      "direction": "s",
+      "speed_factor": 0.8193686407709876
+    },
+    {
+      "id": "hv_3",
+      "type": "cav",
+      "depart": 27.3,
+      "origin": "s2c",
+      "lane": "s2c_1",
+      "exit": "c2n",
+      "direction": "s",
+      "speed_factor": 1.0743421581443156
+    },
+    {
+      "id": "cav_13",
+      "type": "cav",
+      "depart": 33.2,
+      "origin": "e2c",
+      "lane": "e2c_1",
+      "exit": "c2w",
+      "direction": "s",
+      "speed_factor": 0.8570953170580975
+    },
+    {
+      "id": "cav_2",
+      "type": "cav",
+      "depart": 37.5,
+      "origin": "s2c",
+      "lane": "s2c_0",
+      "exit": "c2e",
+      "direction": "r",
+      "speed_factor": 0.8340220289060472
+    },
+    {
+      "id": "cav_9",
+      "type": "cav",
+      "depart": 37.5,
+      "origin": "s2c",
+      "lane": "s2c_1",
+      "exit": "c2n",
+      "direction": "s",
+      "speed_factor": 0.8021203219316866
+    },
+    {
+      "id": "hv_5",
+      "type": "cav",
+      "depart": 43.1,
+      "origin": "n2c",
+      "lane": "n2c_0",
+      "exit": "c2s",
+      "direction": "s",
+      "speed_factor": 0.9839460116024907
+    },
+    {
+      "id": "cav_11",
+      "type": "cav",
+      "depart": 44.7,
+      "origin": "w2c",
+      "lane": "w2c_0",
+      "exit": "c2s",
+      "direction": "r",
+      "speed_factor": 1.1474676934409311
+    },
+    {
+      "id": "hv_2",
+      "type": "hv_normal",
+      "depart": 45.9,
+      "origin": "w2c",
+      "lane": "w2c_0",
+      "exit": "c2e",
+      "direction": "s",
+      "speed_factor": 1.1104630130914486
+    },
+    {
+      "id": "hv_1",
+      "type": "hv_normal",
+      "depart": 48.2,
+      "origin": "s2c",
+      "lane": "s2c_1",
+      "exit": "c2w",
+      "direction": "l",
+      "speed_factor": 1.0167049299507476
+    },
+    {
+      "id": "cav_4",
+      "type": "cav",
+      "depart": 52.9,
+      "origin": "e2c",
+      "lane": "e2c_0",
+      "exit": "c2w",
+      "direction": "s",
+      "speed_factor": 0.9843694876363669
+    },
+    {
+      "id": "cav_8",
+      "type": "cav",
+      "depart": 53.2,
+      "origin": "w2c",
+      "lane": "w2c_0",
+      "exit": "c2e",
+      "direction": "s",
+      "speed_factor": 1.1714693817577324
+    },
+    {
+      "id": "hv_7",
+      "type": "hv_normal",
+      "depart": 56.5,
+      "origin": "w2c",
+      "lane": "w2c_0",
+      "exit": "c2e",
+      "direction": "s",
+      "speed_factor": 0.8938837814693117
+    }
+  ],
+  "end_time": 176.5
+}

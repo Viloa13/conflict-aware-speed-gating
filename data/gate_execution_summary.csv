@@ -1,0 +1,25 @@
+﻿metric,metric_key,cohort,count,gated_cavs,task_count,task_mean_fraction
+首次激活时已近静止（≤0.5 m/s）,initially_queued,discovery,120,494,40,0.21952687255125336
+首次激活时已近静止（≤0.5 m/s）,initially_queued,confirmation,113,508,40,0.19761147660818712
+首次激活时已近静止（≤0.5 m/s）,initially_queued,pooled,233,1002,80,0.20856917457972024
+2.5 m/s²基准所需距离超过可用距离,envelope_unreachable,discovery,211,494,40,0.5029554623652921
+2.5 m/s²基准所需距离超过可用距离,envelope_unreachable,confirmation,215,508,40,0.4813626898127672
+2.5 m/s²基准所需距离超过可用距离,envelope_unreachable,pooled,426,1002,80,0.49215907608902965
+瞬时5 m/s²基准所需距离超过可用距离,instant_max_unreachable,discovery,57,494,40,0.1357470011069082
+瞬时5 m/s²基准所需距离超过可用距离,instant_max_unreachable,confirmation,53,508,40,0.11532834844464102
+瞬时5 m/s²基准所需距离超过可用距离,instant_max_unreachable,pooled,110,1002,80,0.12553767477577463
+带原命令斜率限制的最大制动基准超距,ramp_unreachable,discovery,129,494,40,0.30108358069948626
+带原命令斜率限制的最大制动基准超距,ramp_unreachable,confirmation,148,508,40,0.32492614809081527
+带原命令斜率限制的最大制动基准超距,ramp_unreachable,pooled,277,1002,80,0.31300486439515074
+首个闭合段内在入口前达到≤0.1 m/s,first_episode_stop,discovery,293,494,40,0.5695587774583517
+首个闭合段内在入口前达到≤0.1 m/s,first_episode_stop,confirmation,278,508,40,0.5205273293527938
+首个闭合段内在入口前达到≤0.1 m/s,first_episode_stop,pooled,571,1002,80,0.5450430534055728
+首个闭合段内在入口前达到≤0.5 m/s,first_episode_near_stop,discovery,351,494,40,0.6914828949000775
+首个闭合段内在入口前达到≤0.5 m/s,first_episode_near_stop,confirmation,333,508,40,0.6316691698609268
+首个闭合段内在入口前达到≤0.5 m/s,first_episode_near_stop,pooled,684,1002,80,0.6615760323805022
+未近静止、但入口前速度下降≥0.5 m/s,first_episode_moving_slowdown,discovery,131,494,40,0.2856938764494879
+未近静止、但入口前速度下降≥0.5 m/s,first_episode_moving_slowdown,confirmation,151,508,40,0.3268939659197012
+未近静止、但入口前速度下降≥0.5 m/s,first_episode_moving_slowdown,pooled,282,1002,80,0.30629392118459453
+任一闭合段内进入冲突区,entry_while_closed,discovery,24,494,40,0.039777466685361425
+任一闭合段内进入冲突区,entry_while_closed,confirmation,23,508,40,0.04956581097351221
+任一闭合段内进入冲突区,entry_while_closed,pooled,47,1002,80,0.04467163882943682

@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 93000,
+    "positive_target_steps": 2208,
+    "registered": 22,
+    "arrived": 22,
+    "command_jerk": 10.0,
+    "collisions": 0,
+    "teleports": 0
+  },
+  {
+    "seed": 93030,
+    "positive_target_steps": 4979,
+    "registered": 44,
+    "arrived": 44,
+    "command_jerk": 10.0,
+    "collisions": 0,
+    "teleports": 0
+  }
+]

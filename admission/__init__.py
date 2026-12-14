@@ -1,0 +1,1 @@
+"""Frozen intersection-study components."""

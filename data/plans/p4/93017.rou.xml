@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="cav" accel="3.2" decel="5.0" sigma="0.0" length="5" minGap="1.8" maxSpeed="50" carFollowModel="IDM" speedFactor="1.0" speedDev="0" />
+  <vType id="hv_normal" accel="2.5" decel="4.5" sigma="0.3" length="5" minGap="2.5" tau="1.3" maxSpeed="50" carFollowModel="IDM" speedFactor="1.0" speedDev="0" />
+  <vehicle id="hv_1" type="hv_normal" depart="5.6" departPos="0" departSpeed="8.0" departLane="1" speedFactor="0.9722725687539631">
+    <route edges="e2c c2s" />
+  </vehicle>
+  <vehicle id="hv_4" type="hv_normal" depart="5.9" departPos="0" departSpeed="8.0" departLane="0" speedFactor="1.1403201711180673">
+    <route edges="w2c c2s" />
+  </vehicle>
+  <vehicle id="cav_4" type="cav" depart="10.2" departPos="0" departSpeed="8.0" departLane="1" speedFactor="1.035900408186893">
+    <route edges="n2c c2e" />
+  </vehicle>
+  <vehicle id="hv_6" type="hv_normal" depart="10.6" departPos="0" departSpeed="8.0" departLane="1" speedFactor="0.9232524183690408">
+    <route edges="w2c c2e" />
+  </vehicle>
+  <vehicle id="cav_9" type="hv_normal" depart="14.0" departPos="0" departSpeed="8.0" departLane="0" speedFactor="0.994822753996746">
+    <route edges="n2c c2w" />
+  </vehicle>
+  <vehicle id="cav_7" type="cav" depart="15.4" departPos="0" departSpeed="8.0" departLane="1" speedFactor="0.7994553149234659">
+    <route edges="n2c c2e" />
+  </vehicle>
+  <vehicle id="hv_3" type="hv_normal" depart="17.2" departPos="0" departSpeed="8.0" departLane="0" speedFactor="0.9814852756933453">
+    <route edges="s2c c2e" />
+  </vehicle>
+  <vehicle id="cav_2" type="cav" depart="26.3" departPos="0" departSpeed="8.0" departLane="0" speedFactor="0.9893517303612557">
+    <route edges="s2c c2e" />
+  </vehicle>
+  <vehicle id="hv_5" type="hv_normal" depart="27.7" departPos="0" departSpeed="8.0" departLane="0" speedFactor="0.8760705814856143">
+    <route edges="e2c c2w" />
+  </vehicle>
+  <vehicle id="cav_12" type="hv_normal" depart="30.8" departPos="0" departSpeed="8.0" departLane="1" speedFactor="0.9323847329245796">
+    <route edges="n2c c2e" />
+  </vehicle>
+  <vehicle id="hv_7" type="hv_normal" depart="32.1" departPos="0" departSpeed="8.0" departLane="1" speedFactor="0.994028339724584">
+    <route edges="w2c c2e" />
+  </vehicle>
+  <vehicle id="cav_6" type="hv_normal" depart="32.3" departPos="0" departSpeed="8.0" departLane="0" speedFactor="0.9953301387664605">
+    <route edges="s2c c2n" />
+  </vehicle>
+  <vehicle id="cav_1" type="hv_normal" depart="33.0" departPos="0" departSpeed="8.0" departLane="1" speedFactor="0.9310562332960596">
+    <route edges="n2c c2s" />
+  </vehicle>
+  <vehicle id="cav_11" type="cav" depart="33.4" departPos="0" departSpeed="8.0" departLane="1" speedFactor="0.8849685422010849">
+    <route edges="s2c c2w" />
+  </vehicle>
+  <vehicle id="cav_0" type="cav" depart="33.7" departPos="0" departSpeed="8.0" departLane="0" speedFactor="0.9009535104548376">
+    <route edges="e2c c2w" />
+  </vehicle>
+  <vehicle id="cav_10" type="cav" depart="36.9" departPos="0" departSpeed="8.0" departLane="0" speedFactor="1.0643306100404515">
+    <route edges="e2c c2w" />
+  </vehicle>
+  <vehicle id="cav_8" type="hv_normal" depart="41.6" departPos="0" departSpeed="8.0" departLane="0" speedFactor="1.0996153429585922">
+    <route edges="s2c c2e" />
+  </vehicle>
+  <vehicle id="cav_13" type="cav" depart="50.2" departPos="0" departSpeed="8.0" departLane="0" speedFactor="1.0807525349433766">
+    <route edges="w2c c2s" />
+  </vehicle>
+  <vehicle id="hv_0" type="hv_normal" depart="50.8" departPos="0" departSpeed="8.0" departLane="1" speedFactor="1.1347634397174642">
+    <route edges="w2c c2n" />
+  </vehicle>
+  <vehicle id="hv_2" type="hv_normal" depart="54.4" departPos="0" departSpeed="8.0" departLane="1" speedFactor="0.9198239295809789">
+    <route edges="e2c c2s" />
+  </vehicle>
+  <vehicle id="cav_3" type="hv_normal" depart="57.8" departPos="0" departSpeed="8.0" departLane="0" speedFactor="1.0584895862988173">
+    <route edges="e2c c2w" />
+  </vehicle>
+  <vehicle id="cav_5" type="cav" depart="59.9" departPos="0" departSpeed="8.0" departLane="0" speedFactor="0.9443202426870376">
+    <route edges="s2c c2n" />
+  </vehicle>
+</routes>

@@ -1,0 +1,3468 @@
+{
+  "methods": {
+    "R1-C": {
+      "complete": 40,
+      "total": 40,
+      "arrived": 1320,
+      "cav_count": 840,
+      "hdv_count": 480,
+      "collision_records": 0,
+      "teleports": 0,
+      "hdv_emergency_events": 107,
+      "hdv_emergency_vehicles": 58,
+      "hdv_emergency_duration_s": 13.500000000000002,
+      "cav_jerk_vehicles": 807,
+      "cav_jerk_valid_vehicles": 840,
+      "cav_jerk_exceed_steps": 5877,
+      "cav_jerk_valid_steps": 383342,
+      "hdv_emergency_tasks": 27,
+      "hdv_peak_braking": -9.000000000000004,
+      "cav_jerk_peak": 80.00000000000003,
+      "mean_team_per_vehicle": 43.225227272727274,
+      "mean_cav_s": 966.18,
+      "mean_hdv_s": 613.1675,
+      "mean_entrance_s": 578.48,
+      "mean_approach_queue_s": 804.0600000000001,
+      "mean_team_s": 1579.3475,
+      "command": {
+        "approach_steps": 176540,
+        "active_steps": 0,
+        "changed_steps": 0,
+        "activated_vehicles": 0,
+        "changed_vehicles": 0,
+        "negative_commands": 0,
+        "actual_decel": 0,
+        "target_lowered": 0,
+        "changed_vehicle_seconds": 0.0,
+        "active_vehicle_seconds": 0.0,
+        "mean_changed_delta": null
+      }
+    },
+    "R1": {
+      "complete": 40,
+      "total": 40,
+      "arrived": 1320,
+      "cav_count": 840,
+      "hdv_count": 480,
+      "collision_records": 0,
+      "teleports": 0,
+      "hdv_emergency_events": 64,
+      "hdv_emergency_vehicles": 36,
+      "hdv_emergency_duration_s": 8.0,
+      "cav_jerk_vehicles": 784,
+      "cav_jerk_valid_vehicles": 840,
+      "cav_jerk_exceed_steps": 4630,
+      "cav_jerk_valid_steps": 348131,
+      "hdv_emergency_tasks": 23,
+      "hdv_peak_braking": -9.0,
+      "cav_jerk_peak": 80.00000000000003,
+      "mean_team_per_vehicle": 39.47079545454545,
+      "mean_cav_s": 878.1899999999999,
+      "mean_hdv_s": 530.9925,
+      "mean_entrance_s": 479.2025,
+      "mean_approach_queue_s": 650.7875,
+      "mean_team_s": 1409.1825,
+      "command": {
+        "approach_steps": 157004,
+        "active_steps": 84557,
+        "changed_steps": 44546,
+        "activated_vehicles": 469,
+        "changed_vehicles": 340,
+        "negative_commands": 13219,
+        "actual_decel": 11882,
+        "target_lowered": 84557,
+        "changed_vehicle_seconds": 4454.6,
+        "active_vehicle_seconds": 8455.7,
+        "mean_changed_delta": -1.0295623858184508
+      }
+    },
+    "NCS": {
+      "complete": 40,
+      "total": 40,
+      "arrived": 1320,
+      "cav_count": 840,
+      "hdv_count": 480,
+      "collision_records": 0,
+      "teleports": 0,
+      "hdv_emergency_events": 94,
+      "hdv_emergency_vehicles": 45,
+      "hdv_emergency_duration_s": 11.5,
+      "cav_jerk_vehicles": 766,
+      "cav_jerk_valid_vehicles": 840,
+      "cav_jerk_exceed_steps": 5946,
+      "cav_jerk_valid_steps": 380616,
+      "hdv_emergency_tasks": 28,
+      "hdv_peak_braking": -9.000000000000004,
+      "cav_jerk_peak": 80.00000000000003,
+      "mean_team_per_vehicle": 43.01647727272727,
+      "mean_cav_s": 959.395,
+      "mean_hdv_s": 604.95,
+      "mean_entrance_s": 572.4275,
+      "mean_approach_queue_s": 784.6675,
+      "mean_team_s": 1564.345,
+      "command": {
+        "approach_steps": 177439,
+        "active_steps": 177439,
+        "changed_steps": 18722,
+        "activated_vehicles": 840,
+        "changed_vehicles": 840,
+        "negative_commands": 4606,
+        "actual_decel": 34408,
+        "target_lowered": 177439,
+        "changed_vehicle_seconds": 1872.2,
+        "active_vehicle_seconds": 17743.9,
+        "mean_changed_delta": -0.8940519129105904
+      }
+    }
+  },
+  "comparisons": {
+    "R1 minus NCS": {
+      "pairs": [
+        {
+          "seed": 93000,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -0.3272727272727316,
+          "cav_s": 4.899999999999977,
+          "hdv_s": -12.099999999999994,
+          "entrance_s": -2.3000000000000114,
+          "approach_queue_s": -4.0
+        },
+        {
+          "seed": 93001,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -0.15909090909091006,
+          "cav_s": 1.7000000000000455,
+          "hdv_s": -5.200000000000017,
+          "entrance_s": 5.100000000000023,
+          "approach_queue_s": 5.200000000000017
+        },
+        {
+          "seed": 93002,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -3.5363636363636353,
+          "cav_s": -44.5,
+          "hdv_s": -33.30000000000001,
+          "entrance_s": -69.79999999999998,
+          "approach_queue_s": -69.79999999999998
+        },
+        {
+          "seed": 93003,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 2.1772727272727295,
+          "cav_s": 36.799999999999955,
+          "hdv_s": 11.099999999999994,
+          "entrance_s": 37.29999999999998,
+          "approach_queue_s": 52.19999999999999
+        },
+        {
+          "seed": 93004,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -7.913636363636364,
+          "cav_s": -75.59999999999997,
+          "hdv_s": -98.50000000000006,
+          "entrance_s": -155.2,
+          "approach_queue_s": -139.39999999999998
+        },
+        {
+          "seed": 93005,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 0.7590909090909079,
+          "cav_s": 5.899999999999977,
+          "hdv_s": 10.800000000000011,
+          "entrance_s": 11.599999999999966,
+          "approach_queue_s": 21.299999999999955
+        },
+        {
+          "seed": 93006,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -0.6454545454545446,
+          "cav_s": -5.600000000000023,
+          "hdv_s": -8.600000000000023,
+          "entrance_s": -1.9999999999999716,
+          "approach_queue_s": -1.299999999999983
+        },
+        {
+          "seed": 93007,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -3.3909090909090835,
+          "cav_s": -48.599999999999966,
+          "hdv_s": -25.99999999999997,
+          "entrance_s": -57.0,
+          "approach_queue_s": -57.0
+        },
+        {
+          "seed": 93008,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -7.895454545454545,
+          "cav_s": -58.200000000000045,
+          "hdv_s": -115.5,
+          "entrance_s": -150.3,
+          "approach_queue_s": -150.3
+        },
+        {
+          "seed": 93009,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 6.468181818181822,
+          "cav_s": 109.30000000000001,
+          "hdv_s": 33.0,
+          "entrance_s": 140.90000000000003,
+          "approach_queue_s": 140.90000000000003
+        },
+        {
+          "seed": 93010,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 6.350000000000001,
+          "cav_s": 92.59999999999997,
+          "hdv_s": 47.099999999999966,
+          "entrance_s": 119.1,
+          "approach_queue_s": 119.1
+        },
+        {
+          "seed": 93011,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 1.8545454545454518,
+          "cav_s": 37.799999999999955,
+          "hdv_s": 3.0,
+          "entrance_s": 35.0,
+          "approach_queue_s": 42.89999999999998
+        },
+        {
+          "seed": 93012,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 1.3954545454545482,
+          "cav_s": -2.8999999999999773,
+          "hdv_s": 33.60000000000002,
+          "entrance_s": 29.400000000000034,
+          "approach_queue_s": 29.400000000000034
+        },
+        {
+          "seed": 93013,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": -0.1590909090909065,
+          "cav_s": 23.30000000000001,
+          "hdv_s": -26.80000000000001,
+          "entrance_s": 0.5,
+          "approach_queue_s": 0.5
+        },
+        {
+          "seed": 93014,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.5272727272727238,
+          "cav_s": 10.0,
+          "hdv_s": 1.5999999999999943,
+          "entrance_s": 16.100000000000023,
+          "approach_queue_s": 16.100000000000023
+        },
+        {
+          "seed": 93015,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -0.26818181818182296,
+          "cav_s": -6.600000000000023,
+          "hdv_s": 0.6999999999999886,
+          "entrance_s": -0.700000000000017,
+          "approach_queue_s": -0.700000000000017
+        },
+        {
+          "seed": 93016,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 1.072727272727267,
+          "cav_s": 19.899999999999977,
+          "hdv_s": 3.700000000000017,
+          "entrance_s": 33.30000000000001,
+          "approach_queue_s": 33.30000000000001
+        },
+        {
+          "seed": 93017,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 1.8772727272727252,
+          "cav_s": 75.69999999999999,
+          "hdv_s": -34.39999999999998,
+          "entrance_s": 19.599999999999994,
+          "approach_queue_s": 52.099999999999994
+        },
+        {
+          "seed": 93018,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -0.168181818181818,
+          "cav_s": -12.000000000000057,
+          "hdv_s": 8.300000000000011,
+          "entrance_s": -2.6000000000000014,
+          "approach_queue_s": -2.6000000000000014
+        },
+        {
+          "seed": 93019,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.44090909090909136,
+          "cav_s": 9.699999999999989,
+          "hdv_s": 0.0,
+          "entrance_s": 13.200000000000003,
+          "approach_queue_s": 13.200000000000003
+        },
+        {
+          "seed": 93020,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -17.42499999999999,
+          "cav_s": -450.4000000000001,
+          "hdv_s": -316.30000000000007,
+          "entrance_s": -508.0,
+          "approach_queue_s": -669.8000000000002
+        },
+        {
+          "seed": 93021,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -14.772727272727273,
+          "cav_s": -384.70000000000005,
+          "hdv_s": -265.30000000000007,
+          "entrance_s": -329.29999999999995,
+          "approach_queue_s": -581.5999999999999
+        },
+        {
+          "seed": 93022,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -14.900000000000006,
+          "cav_s": -395.60000000000014,
+          "hdv_s": -260.0,
+          "entrance_s": -410.9999999999999,
+          "approach_queue_s": -606.4
+        },
+        {
+          "seed": 93023,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 0.17954545454545467,
+          "cav_s": 45.99999999999977,
+          "hdv_s": -38.10000000000002,
+          "entrance_s": -6.7999999999999545,
+          "approach_queue_s": -15.099999999999909
+        },
+        {
+          "seed": 93024,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -4.743181818181824,
+          "cav_s": -135.70000000000005,
+          "hdv_s": -73.0,
+          "entrance_s": -135.5999999999999,
+          "approach_queue_s": -191.79999999999973
+        },
+        {
+          "seed": 93025,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -19.836363636363643,
+          "cav_s": -508.39999999999986,
+          "hdv_s": -364.4,
+          "entrance_s": -589.6999999999999,
+          "approach_queue_s": -769.5999999999999
+        },
+        {
+          "seed": 93026,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -14.152272727272731,
+          "cav_s": -316.70000000000005,
+          "hdv_s": -306.0,
+          "entrance_s": -310.0,
+          "approach_queue_s": -572.0999999999997
+        },
+        {
+          "seed": 93027,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -15.106818181818191,
+          "cav_s": -359.60000000000014,
+          "hdv_s": -305.1,
+          "entrance_s": -327.79999999999995,
+          "approach_queue_s": -533.7999999999997
+        },
+        {
+          "seed": 93028,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -2.9204545454545467,
+          "cav_s": -73.09999999999991,
+          "hdv_s": -55.39999999999998,
+          "entrance_s": -73.60000000000002,
+          "approach_queue_s": -106.70000000000016
+        },
+        {
+          "seed": 93029,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -15.847727272727262,
+          "cav_s": -452.89999999999986,
+          "hdv_s": -244.39999999999986,
+          "entrance_s": -460.9999999999999,
+          "approach_queue_s": -608.6999999999998
+        },
+        {
+          "seed": 93030,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": -2.1409090909090907,
+          "cav_s": -59.499999999999886,
+          "hdv_s": -34.69999999999993,
+          "entrance_s": -39.39999999999998,
+          "approach_queue_s": -102.70000000000005
+        },
+        {
+          "seed": 93031,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": -2.747727272727275,
+          "cav_s": -82.39999999999986,
+          "hdv_s": -38.5,
+          "entrance_s": -145.5,
+          "approach_queue_s": -96.20000000000005
+        },
+        {
+          "seed": 93032,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": -15.429545454545448,
+          "cav_s": -361.0,
+          "hdv_s": -317.9000000000001,
+          "entrance_s": -327.0,
+          "approach_queue_s": -604.0000000000002
+        },
+        {
+          "seed": 93033,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 1.606818181818177,
+          "cav_s": 49.600000000000136,
+          "hdv_s": 21.100000000000023,
+          "entrance_s": 10.499999999999886,
+          "approach_queue_s": 59.19999999999993
+        },
+        {
+          "seed": 93034,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.6613636363636317,
+          "cav_s": 13.399999999999864,
+          "hdv_s": 15.700000000000045,
+          "entrance_s": 20.799999999999955,
+          "approach_queue_s": 32.69999999999982
+        },
+        {
+          "seed": 93035,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -3.547727272727272,
+          "cav_s": -43.100000000000136,
+          "hdv_s": -113.0,
+          "entrance_s": -89.90000000000009,
+          "approach_queue_s": -126.0
+        },
+        {
+          "seed": 93036,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -10.913636363636364,
+          "cav_s": -313.29999999999995,
+          "hdv_s": -166.9000000000001,
+          "entrance_s": -385.0,
+          "approach_queue_s": -452.5
+        },
+        {
+          "seed": 93037,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 7.152272727272731,
+          "cav_s": 210.89999999999986,
+          "hdv_s": 103.79999999999995,
+          "entrance_s": 215.0,
+          "approach_queue_s": 271.4000000000001
+        },
+        {
+          "seed": 93038,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 2.5727272727272705,
+          "cav_s": 153.39999999999986,
+          "hdv_s": -40.200000000000045,
+          "entrance_s": 145.5,
+          "approach_queue_s": 102.69999999999993
+        },
+        {
+          "seed": 93039,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 2.0249999999999986,
+          "cav_s": 41.30000000000018,
+          "hdv_s": 47.799999999999955,
+          "entrance_s": -2.3999999999999773,
+          "approach_queue_s": 114.70000000000005
+        }
+      ],
+      "groups": {
+        "all": {
+          "team_per_vehicle": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -3.5456818181818184,
+            "ci95": [
+              -5.067102272727272,
+              -2.0141477272727277
+            ],
+            "wins": 24,
+            "minimum": -19.836363636363643,
+            "maximum": 7.152272727272731,
+            "median": -0.2977272727272773
+          },
+          "cav_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -81.20500000000001,
+            "ci95": [
+              -119.11749999999998,
+              -43.7475
+            ],
+            "wins": 22,
+            "minimum": -508.39999999999986,
+            "maximum": 210.89999999999986,
+            "median": -6.100000000000023
+          },
+          "hdv_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -73.95750000000001,
+            "ci95": [
+              -99.385,
+              -48.410000000000004
+            ],
+            "wins": 25,
+            "minimum": -364.4,
+            "maximum": 103.79999999999995,
+            "median": -30.05000000000001
+          },
+          "entrance_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -93.225,
+            "ci95": [
+              -134.48250000000002,
+              -52.8225
+            ],
+            "wins": 24,
+            "minimum": -589.6999999999999,
+            "maximum": 215.0,
+            "median": -2.4999999999999893
+          },
+          "approach_queue_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -133.88,
+            "ci95": [
+              -188.64999999999998,
+              -78.44249999999998
+            ],
+            "wins": 23,
+            "minimum": -769.5999999999999,
+            "maximum": 271.4000000000001,
+            "median": -3.3000000000000007
+          }
+        },
+        "high_straight": {
+          "team_per_vehicle": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -11.9525,
+            "ci95": [
+              -15.550909090909094,
+              -7.957727272727275
+            ],
+            "wins": 9,
+            "minimum": -19.836363636363643,
+            "maximum": 0.17954545454545467,
+            "median": -14.83636363636364
+          },
+          "cav_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -303.11,
+            "ci95": [
+              -401.69,
+              -193.30000000000013
+            ],
+            "wins": 9,
+            "minimum": -508.39999999999986,
+            "maximum": 45.99999999999977,
+            "median": -372.1500000000001
+          },
+          "hdv_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -222.8,
+            "ci95": [
+              -286.83,
+              -152.60000000000002
+            ],
+            "wins": 10,
+            "minimum": -364.4,
+            "maximum": -38.10000000000002,
+            "median": -262.65000000000003
+          },
+          "entrance_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -315.28,
+            "ci95": [
+              -420.65999999999997,
+              -203.58999999999995
+            ],
+            "wins": 10,
+            "minimum": -589.6999999999999,
+            "maximum": -6.7999999999999545,
+            "median": -328.54999999999995
+          },
+          "approach_queue_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -465.5599999999999,
+            "ci95": [
+              -605.27,
+              -312.0899999999999
+            ],
+            "wins": 10,
+            "minimum": -769.5999999999999,
+            "maximum": -15.099999999999909,
+            "median": -576.8499999999998
+          }
+        },
+        "22_straight_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -1.9518181818181823,
+            "ci95": [
+              -5.287272727272727,
+              0.7418181818181815
+            ],
+            "wins": 4,
+            "minimum": -7.913636363636364,
+            "maximum": 2.1772727272727295,
+            "median": -0.3272727272727316
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -15.339999999999998,
+            "ci95": [
+              -53.11999999999998,
+              17.019999999999982
+            ],
+            "wins": 2,
+            "minimum": -75.59999999999997,
+            "maximum": 36.799999999999955,
+            "median": 1.7000000000000455
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -27.600000000000016,
+            "ci95": [
+              -63.540000000000035,
+              -0.06000000000000796
+            ],
+            "wins": 4,
+            "minimum": -98.50000000000006,
+            "maximum": 11.099999999999994,
+            "median": -12.099999999999994
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -36.98,
+            "ci95": [
+              -103.96,
+              16.5
+            ],
+            "wins": 3,
+            "minimum": -155.2,
+            "maximum": 37.29999999999998,
+            "median": -2.3000000000000114
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -31.15999999999999,
+            "ci95": [
+              -96.55999999999997,
+              22.160000000000004
+            ],
+            "wins": 3,
+            "minimum": -139.39999999999998,
+            "maximum": 52.19999999999999,
+            "median": -4.0
+          }
+        },
+        "22_straight_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -0.9409090909090885,
+            "ci95": [
+              -5.192727272727268,
+              3.0736363636363677
+            ],
+            "wins": 3,
+            "minimum": -7.895454545454545,
+            "maximum": 6.468181818181822,
+            "median": -0.6454545454545446
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 0.559999999999991,
+            "ci95": [
+              -43.84000000000001,
+              55.11999999999999
+            ],
+            "wins": 3,
+            "minimum": -58.200000000000045,
+            "maximum": 109.30000000000001,
+            "median": -5.600000000000023
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -21.259999999999998,
+            "ci95": [
+              -72.33999999999999,
+              15.8
+            ],
+            "wins": 3,
+            "minimum": -115.5,
+            "maximum": 33.0,
+            "median": -8.600000000000023
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -11.359999999999996,
+            "ci95": [
+              -94.32000000000001,
+              72.74000000000004
+            ],
+            "wins": 3,
+            "minimum": -150.3,
+            "maximum": 140.90000000000003,
+            "median": -1.9999999999999716
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -9.280000000000001,
+            "ci95": [
+              -94.32000000000001,
+              72.88000000000002
+            ],
+            "wins": 3,
+            "minimum": -150.3,
+            "maximum": 140.90000000000003,
+            "median": -1.299999999999983
+          }
+        },
+        "22_turning_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 1.9936363636363637,
+            "ci95": [
+              0.42636363636363656,
+              4.286363636363636
+            ],
+            "wins": 1,
+            "minimum": -0.1590909090909065,
+            "maximum": 6.350000000000001,
+            "median": 1.3954545454545482
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 32.15999999999999,
+            "ci95": [
+              7.5000000000000115,
+              64.87999999999998
+            ],
+            "wins": 1,
+            "minimum": -2.8999999999999773,
+            "maximum": 92.59999999999997,
+            "median": 23.30000000000001
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 11.699999999999994,
+            "ci95": [
+              -9.480000000000008,
+              35.29999999999998
+            ],
+            "wins": 1,
+            "minimum": -26.80000000000001,
+            "maximum": 47.099999999999966,
+            "median": 3.0
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 40.02000000000001,
+            "ci95": [
+              12.060000000000013,
+              81.67999999999999
+            ],
+            "wins": 0,
+            "minimum": 0.5,
+            "maximum": 119.1,
+            "median": 29.400000000000034
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 41.60000000000001,
+            "ci95": [
+              12.1,
+              83.22
+            ],
+            "wins": 0,
+            "minimum": 0.5,
+            "maximum": 119.1,
+            "median": 29.400000000000034
+          }
+        },
+        "22_turning_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 0.5909090909090885,
+            "ci95": [
+              -0.08636363636363811,
+              1.3027272727272716
+            ],
+            "wins": 2,
+            "minimum": -0.26818181818182296,
+            "maximum": 1.8772727272727252,
+            "median": 0.44090909090909136
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 17.339999999999975,
+            "ci95": [
+              -5.500000000000034,
+              46.99999999999998
+            ],
+            "wins": 2,
+            "minimum": -12.000000000000057,
+            "maximum": 75.69999999999999,
+            "median": 9.699999999999989
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -4.339999999999992,
+            "ci95": [
+              -19.759999999999984,
+              5.2600000000000025
+            ],
+            "wins": 1,
+            "minimum": -34.39999999999998,
+            "maximum": 8.300000000000011,
+            "median": 0.6999999999999886
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 12.559999999999999,
+            "ci95": [
+              1.3199999999999932,
+              23.800000000000004
+            ],
+            "wins": 2,
+            "minimum": -2.6000000000000014,
+            "maximum": 33.30000000000001,
+            "median": 13.200000000000003
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 19.06,
+            "ci95": [
+              1.3199999999999932,
+              37.4
+            ],
+            "wins": 2,
+            "minimum": -2.6000000000000014,
+            "maximum": 52.099999999999994,
+            "median": 13.200000000000003
+          }
+        },
+        "44_straight_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -10.332272727272727,
+            "ci95": [
+              -15.884545454545451,
+              -3.820909090909093
+            ],
+            "wins": 4,
+            "minimum": -17.42499999999999,
+            "maximum": 0.17954545454545467,
+            "median": -14.772727272727273
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -264.0800000000001,
+            "ci95": [
+              -415.34000000000015,
+              -89.62000000000016
+            ],
+            "wins": 4,
+            "minimum": -450.4000000000001,
+            "maximum": 45.99999999999977,
+            "median": -384.70000000000005
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -190.54000000000002,
+            "ci95": [
+              -284.64000000000004,
+              -90.52000000000002
+            ],
+            "wins": 5,
+            "minimum": -316.30000000000007,
+            "maximum": -38.10000000000002,
+            "median": -260.0
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -278.13999999999993,
+            "ci95": [
+              -433.4599999999999,
+              -113.39999999999993
+            ],
+            "wins": 5,
+            "minimum": -508.0,
+            "maximum": -6.7999999999999545,
+            "median": -329.29999999999995
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -412.93999999999994,
+            "ci95": [
+              -626.8,
+              -168.69999999999987
+            ],
+            "wins": 5,
+            "minimum": -669.8000000000002,
+            "maximum": -15.099999999999909,
+            "median": -581.5999999999999
+          }
+        },
+        "44_straight_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -13.572727272727274,
+            "ci95": [
+              -17.901818181818186,
+              -7.795000000000004
+            ],
+            "wins": 5,
+            "minimum": -19.836363636363643,
+            "maximum": -2.9204545454545467,
+            "median": -15.106818181818191
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -342.14,
+            "ci95": [
+              -458.95999999999987,
+              -197.77999999999992
+            ],
+            "wins": 5,
+            "minimum": -508.39999999999986,
+            "maximum": -73.09999999999991,
+            "median": -359.60000000000014
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -255.05999999999997,
+            "ci95": [
+              -329.18,
+              -154.99999999999994
+            ],
+            "wins": 5,
+            "minimum": -364.4,
+            "maximum": -55.39999999999998,
+            "median": -305.1
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -352.41999999999996,
+            "ci95": [
+              -508.01999999999987,
+              -198.35999999999999
+            ],
+            "wins": 5,
+            "minimum": -589.6999999999999,
+            "maximum": -73.60000000000002,
+            "median": -327.79999999999995
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -518.1799999999998,
+            "ci95": [
+              -690.2599999999999,
+              -292.85999999999996
+            ],
+            "wins": 5,
+            "minimum": -769.5999999999999,
+            "maximum": -106.70000000000016,
+            "median": -572.0999999999997
+          }
+        },
+        "44_turning_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -3.6100000000000008,
+            "ci95": [
+              -9.553636363636361,
+              0.47909090909090535
+            ],
+            "wins": 3,
+            "minimum": -15.429545454545448,
+            "maximum": 1.606818181818177,
+            "median": -2.1409090909090907
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -87.97999999999995,
+            "ci95": [
+              -225.82,
+              13.300000000000022
+            ],
+            "wins": 3,
+            "minimum": -361.0,
+            "maximum": 49.600000000000136,
+            "median": -59.499999999999886
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -70.85999999999999,
+            "ci95": [
+              -194.54000000000002,
+              7.780000000000041
+            ],
+            "wins": 3,
+            "minimum": -317.9000000000001,
+            "maximum": 21.100000000000023,
+            "median": -34.69999999999993
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -96.12000000000003,
+            "ci95": [
+              -221.14000000000001,
+              4.639999999999941
+            ],
+            "wins": 3,
+            "minimum": -327.0,
+            "maximum": 20.799999999999955,
+            "median": -39.39999999999998
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -142.2000000000001,
+            "ci95": [
+              -375.1000000000002,
+              17.51999999999989
+            ],
+            "wins": 3,
+            "minimum": -604.0000000000002,
+            "maximum": 59.19999999999993,
+            "median": -96.20000000000005
+          }
+        },
+        "44_turning_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -0.5422727272727272,
+            "ci95": [
+              -5.827272727272726,
+              4.295
+            ],
+            "wins": 2,
+            "minimum": -10.913636363636364,
+            "maximum": 7.152272727272731,
+            "median": 2.0249999999999986
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 9.839999999999964,
+            "ci95": [
+              -165.92000000000002,
+              153.97999999999993
+            ],
+            "wins": 2,
+            "minimum": -313.29999999999995,
+            "maximum": 210.89999999999986,
+            "median": 41.30000000000018
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -33.700000000000045,
+            "ci95": [
+              -120.00000000000004,
+              52.59999999999995
+            ],
+            "wins": 3,
+            "minimum": -166.9000000000001,
+            "maximum": 103.79999999999995,
+            "median": -40.200000000000045
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -23.360000000000014,
+            "ci95": [
+              -219.88000000000002,
+              143.72
+            ],
+            "wins": 3,
+            "minimum": -385.0,
+            "maximum": 215.0,
+            "median": -2.3999999999999773
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -17.939999999999987,
+            "ci95": [
+              -242.42,
+              174.98000000000005
+            ],
+            "wins": 2,
+            "minimum": -452.5,
+            "maximum": 271.4000000000001,
+            "median": 102.69999999999993
+          }
+        }
+      }
+    },
+    "R1 minus R1-C": {
+      "pairs": [
+        {
+          "seed": 93000,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -0.14999999999999858,
+          "cav_s": 8.600000000000023,
+          "hdv_s": -11.900000000000006,
+          "entrance_s": -1.0,
+          "approach_queue_s": -2.6999999999999886
+        },
+        {
+          "seed": 93001,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 0.1090909090909058,
+          "cav_s": 6.100000000000023,
+          "hdv_s": -3.6999999999999886,
+          "entrance_s": 7.700000000000017,
+          "approach_queue_s": 10.700000000000017
+        },
+        {
+          "seed": 93002,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 0.6590909090909101,
+          "cav_s": 7.199999999999989,
+          "hdv_s": 7.300000000000011,
+          "entrance_s": 5.5,
+          "approach_queue_s": 5.5
+        },
+        {
+          "seed": 93003,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 2.286363636363639,
+          "cav_s": 38.799999999999955,
+          "hdv_s": 11.5,
+          "entrance_s": 37.79999999999998,
+          "approach_queue_s": 52.69999999999999
+        },
+        {
+          "seed": 93004,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -5.759090909090908,
+          "cav_s": -51.19999999999999,
+          "hdv_s": -75.50000000000006,
+          "entrance_s": -100.5,
+          "approach_queue_s": -100.10000000000002
+        },
+        {
+          "seed": 93005,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 1.0045454545454575,
+          "cav_s": 9.499999999999886,
+          "hdv_s": 12.600000000000023,
+          "entrance_s": 14.399999999999977,
+          "approach_queue_s": 24.599999999999966
+        },
+        {
+          "seed": 93006,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -1.6681818181818144,
+          "cav_s": -23.19999999999999,
+          "hdv_s": -13.5,
+          "entrance_s": -28.19999999999999,
+          "approach_queue_s": -28.19999999999999
+        },
+        {
+          "seed": 93007,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -3.2636363636363583,
+          "cav_s": -45.89999999999992,
+          "hdv_s": -25.900000000000006,
+          "entrance_s": -56.60000000000002,
+          "approach_queue_s": -56.60000000000002
+        },
+        {
+          "seed": 93008,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -5.686363636363634,
+          "cav_s": -25.0,
+          "hdv_s": -100.10000000000002,
+          "entrance_s": -105.79999999999995,
+          "approach_queue_s": -105.79999999999995
+        },
+        {
+          "seed": 93009,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 5.059090909090912,
+          "cav_s": 99.69999999999999,
+          "hdv_s": 11.600000000000023,
+          "entrance_s": 114.30000000000004,
+          "approach_queue_s": 114.30000000000004
+        },
+        {
+          "seed": 93010,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 6.472727272727276,
+          "cav_s": 94.5,
+          "hdv_s": 47.900000000000006,
+          "entrance_s": 119.19999999999999,
+          "approach_queue_s": 119.19999999999999
+        },
+        {
+          "seed": 93011,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 2.2090909090909037,
+          "cav_s": 42.99999999999994,
+          "hdv_s": 5.600000000000023,
+          "entrance_s": 38.60000000000002,
+          "approach_queue_s": 47.0
+        },
+        {
+          "seed": 93012,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 1.577272727272728,
+          "cav_s": 0.6000000000000227,
+          "hdv_s": 34.10000000000002,
+          "entrance_s": 31.000000000000057,
+          "approach_queue_s": 31.000000000000057
+        },
+        {
+          "seed": 93013,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.8681818181818208,
+          "cav_s": 30.900000000000034,
+          "hdv_s": -11.799999999999983,
+          "entrance_s": 20.40000000000002,
+          "approach_queue_s": 20.40000000000002
+        },
+        {
+          "seed": 93014,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.7090909090909108,
+          "cav_s": 13.199999999999989,
+          "hdv_s": 2.4000000000000057,
+          "entrance_s": 16.20000000000001,
+          "approach_queue_s": 16.20000000000001
+        },
+        {
+          "seed": 93015,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.05000000000000071,
+          "cav_s": -0.39999999999997726,
+          "hdv_s": 1.4999999999999716,
+          "entrance_s": 1.5999999999999943,
+          "approach_queue_s": 1.5999999999999943
+        },
+        {
+          "seed": 93016,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 1.2681818181818159,
+          "cav_s": 23.80000000000001,
+          "hdv_s": 4.099999999999994,
+          "entrance_s": 34.099999999999994,
+          "approach_queue_s": 34.099999999999994
+        },
+        {
+          "seed": 93017,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 1.8863636363636296,
+          "cav_s": 83.49999999999994,
+          "hdv_s": -42.0,
+          "entrance_s": 20.299999999999983,
+          "approach_queue_s": 52.79999999999998
+        },
+        {
+          "seed": 93018,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.7818181818181813,
+          "cav_s": 6.0,
+          "hdv_s": 11.200000000000017,
+          "entrance_s": 19.199999999999996,
+          "approach_queue_s": 19.199999999999996
+        },
+        {
+          "seed": 93019,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.6227272727272748,
+          "cav_s": 13.199999999999989,
+          "hdv_s": 0.5,
+          "entrance_s": 13.200000000000003,
+          "approach_queue_s": 13.200000000000003
+        },
+        {
+          "seed": 93020,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -15.113636363636367,
+          "cav_s": -402.10000000000014,
+          "hdv_s": -262.9,
+          "entrance_s": -444.6999999999998,
+          "approach_queue_s": -601.1999999999998
+        },
+        {
+          "seed": 93021,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -14.479545454545466,
+          "cav_s": -376.4000000000001,
+          "hdv_s": -260.69999999999993,
+          "entrance_s": -325.9000000000001,
+          "approach_queue_s": -573.7000000000003
+        },
+        {
+          "seed": 93022,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -12.220454545454551,
+          "cav_s": -346.0,
+          "hdv_s": -191.69999999999993,
+          "entrance_s": -319.89999999999986,
+          "approach_queue_s": -536.2999999999998
+        },
+        {
+          "seed": 93023,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 1.086363636363636,
+          "cav_s": 77.89999999999986,
+          "hdv_s": -30.100000000000023,
+          "entrance_s": 8.300000000000068,
+          "approach_queue_s": 16.300000000000182
+        },
+        {
+          "seed": 93024,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -4.963636363636361,
+          "cav_s": -138.0999999999999,
+          "hdv_s": -80.29999999999995,
+          "entrance_s": -144.39999999999998,
+          "approach_queue_s": -206.5999999999999
+        },
+        {
+          "seed": 93025,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -24.627272727272725,
+          "cav_s": -605.1999999999998,
+          "hdv_s": -478.4,
+          "entrance_s": -763.1,
+          "approach_queue_s": -960.9000000000001
+        },
+        {
+          "seed": 93026,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -7.979545454545445,
+          "cav_s": -145.70000000000005,
+          "hdv_s": -205.4000000000001,
+          "entrance_s": -114.29999999999995,
+          "approach_queue_s": -285.70000000000005
+        },
+        {
+          "seed": 93027,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -9.143181818181823,
+          "cav_s": -178.70000000000005,
+          "hdv_s": -223.60000000000002,
+          "entrance_s": -158.20000000000005,
+          "approach_queue_s": -315.0
+        },
+        {
+          "seed": 93028,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -2.806818181818187,
+          "cav_s": -75.70000000000005,
+          "hdv_s": -47.80000000000007,
+          "entrance_s": -70.70000000000005,
+          "approach_queue_s": -103.00000000000011
+        },
+        {
+          "seed": 93029,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -26.845454545454537,
+          "cav_s": -729.5,
+          "hdv_s": -451.70000000000005,
+          "entrance_s": -724.7999999999998,
+          "approach_queue_s": -1069.6
+        },
+        {
+          "seed": 93030,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 2.077272727272735,
+          "cav_s": 82.40000000000009,
+          "hdv_s": 9.000000000000114,
+          "entrance_s": 117.49999999999994,
+          "approach_queue_s": 72.79999999999995
+        },
+        {
+          "seed": 93031,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": -13.925000000000004,
+          "cav_s": -354.0999999999999,
+          "hdv_s": -258.6,
+          "entrance_s": -450.6,
+          "approach_queue_s": -531.2
+        },
+        {
+          "seed": 93032,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": -24.01136363636364,
+          "cav_s": -547.8,
+          "hdv_s": -508.70000000000005,
+          "entrance_s": -550.3999999999999,
+          "approach_queue_s": -982.5000000000002
+        },
+        {
+          "seed": 93033,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 1.934090909090905,
+          "cav_s": 59.80000000000018,
+          "hdv_s": 25.299999999999955,
+          "entrance_s": 16.899999999999977,
+          "approach_queue_s": 67.5
+        },
+        {
+          "seed": 93034,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 1.5068181818181756,
+          "cav_s": 35.899999999999864,
+          "hdv_s": 30.40000000000009,
+          "entrance_s": 33.39999999999998,
+          "approach_queue_s": 58.29999999999984
+        },
+        {
+          "seed": 93035,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -6.270454545454548,
+          "cav_s": -145.70000000000005,
+          "hdv_s": -130.19999999999993,
+          "entrance_s": -177.30000000000018,
+          "approach_queue_s": -265.0000000000002
+        },
+        {
+          "seed": 93036,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -9.606818181818184,
+          "cav_s": -314.5999999999999,
+          "hdv_s": -108.10000000000002,
+          "entrance_s": -305.0,
+          "approach_queue_s": -424.4000000000001
+        },
+        {
+          "seed": 93037,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 4.147727272727273,
+          "cav_s": 131.20000000000005,
+          "hdv_s": 51.299999999999955,
+          "entrance_s": 136.60000000000002,
+          "approach_queue_s": 156.30000000000018
+        },
+        {
+          "seed": 93038,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 1.0500000000000043,
+          "cav_s": 123.0,
+          "hdv_s": -76.79999999999995,
+          "entrance_s": 96.90000000000009,
+          "approach_queue_s": 32.5
+        },
+        {
+          "seed": 93039,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.9772727272727266,
+          "cav_s": -3.099999999999909,
+          "hdv_s": 46.10000000000002,
+          "entrance_s": -32.799999999999955,
+          "approach_queue_s": 51.40000000000009
+        }
+      ],
+      "groups": {
+        "all": {
+          "team_per_vehicle": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -3.754431818181818,
+            "ci95": [
+              -5.706988636363636,
+              -1.916875
+            ],
+            "wins": 18,
+            "minimum": -26.845454545454537,
+            "maximum": 6.472727272727276,
+            "median": 0.3659090909090903
+          },
+          "cav_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -87.99,
+            "ci95": [
+              -138.0475,
+              -39.88000000000001
+            ],
+            "wins": 19,
+            "minimum": -729.5,
+            "maximum": 131.20000000000005,
+            "median": 3.3000000000000114
+          },
+          "hdv_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -82.175,
+            "ci95": [
+              -115.975,
+              -50.0925
+            ],
+            "wins": 23,
+            "minimum": -508.70000000000005,
+            "maximum": 51.299999999999955,
+            "median": -12.700000000000003
+          },
+          "entrance_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -99.27749999999999,
+            "ci95": [
+              -152.4075,
+              -47.249999999999986
+            ],
+            "wins": 19,
+            "minimum": -763.1,
+            "maximum": 136.60000000000002,
+            "median": 3.549999999999997
+          },
+          "approach_queue_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -153.2725,
+            "ci95": [
+              -228.33000000000004,
+              -82.7525
+            ],
+            "wins": 18,
+            "minimum": -1069.6,
+            "maximum": 156.30000000000018,
+            "median": 8.100000000000009
+          }
+        },
+        "high_straight": {
+          "team_per_vehicle": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -11.709318181818183,
+            "ci95": [
+              -16.637500000000003,
+              -6.744318181818186
+            ],
+            "wins": 9,
+            "minimum": -26.845454545454537,
+            "maximum": 1.086363636363636,
+            "median": -10.681818181818187
+          },
+          "cav_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -291.95000000000005,
+            "ci95": [
+              -431.73,
+              -153.96000000000004
+            ],
+            "wins": 9,
+            "minimum": -729.5,
+            "maximum": 77.89999999999986,
+            "median": -262.35
+          },
+          "hdv_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -223.26,
+            "ci95": [
+              -302.09000000000003,
+              -141.16000000000003
+            ],
+            "wins": 10,
+            "minimum": -478.4,
+            "maximum": -30.100000000000023,
+            "median": -214.50000000000006
+          },
+          "entrance_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -305.77,
+            "ci95": [
+              -459.8599999999999,
+              -158.03999999999996
+            ],
+            "wins": 9,
+            "minimum": -763.1,
+            "maximum": 8.300000000000068,
+            "median": -239.04999999999995
+          },
+          "approach_queue_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -463.57,
+            "ci95": [
+              -663.0699999999999,
+              -264.52
+            ],
+            "wins": 9,
+            "minimum": -1069.6,
+            "maximum": 16.300000000000182,
+            "median": -425.6499999999999
+          }
+        },
+        "22_straight_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -0.5709090909090904,
+            "ci95": [
+              -3.3018181818181818,
+              1.4154545454545455
+            ],
+            "wins": 2,
+            "minimum": -5.759090909090908,
+            "maximum": 2.286363636363639,
+            "median": 0.1090909090909058
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 1.9,
+            "ci95": [
+              -27.779999999999983,
+              26.159999999999968
+            ],
+            "wins": 1,
+            "minimum": -51.19999999999999,
+            "maximum": 38.799999999999955,
+            "median": 7.199999999999989
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -14.460000000000008,
+            "ci95": [
+              -45.38000000000004,
+              6.7800000000000065
+            ],
+            "wins": 3,
+            "minimum": -75.50000000000006,
+            "maximum": 11.5,
+            "median": -3.6999999999999886
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -10.1,
+            "ci95": [
+              -57.65999999999999,
+              24.019999999999992
+            ],
+            "wins": 2,
+            "minimum": -100.5,
+            "maximum": 37.79999999999998,
+            "median": 5.5
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -6.780000000000001,
+            "ci95": [
+              -56.82000000000001,
+              33.22
+            ],
+            "wins": 2,
+            "minimum": -100.10000000000002,
+            "maximum": 52.69999999999999,
+            "median": 5.5
+          }
+        },
+        "22_straight_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -0.9109090909090873,
+            "ci95": [
+              -3.9136363636363596,
+              2.3681818181818217
+            ],
+            "wins": 3,
+            "minimum": -5.686363636363634,
+            "maximum": 5.059090909090912,
+            "median": -1.6681818181818144
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 3.0199999999999934,
+            "ci95": [
+              -32.999999999999964,
+              52.539999999999985
+            ],
+            "wins": 3,
+            "minimum": -45.89999999999992,
+            "maximum": 99.69999999999999,
+            "median": -23.19999999999999
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -23.059999999999995,
+            "ci95": [
+              -62.92,
+              6.980000000000018
+            ],
+            "wins": 3,
+            "minimum": -100.10000000000002,
+            "maximum": 12.600000000000023,
+            "median": -13.5
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -12.37999999999999,
+            "ci95": [
+              -71.91999999999999,
+              54.36
+            ],
+            "wins": 3,
+            "minimum": -105.79999999999995,
+            "maximum": 114.30000000000004,
+            "median": -28.19999999999999
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -10.339999999999993,
+            "ci95": [
+              -70.6,
+              57.300000000000026
+            ],
+            "wins": 3,
+            "minimum": -105.79999999999995,
+            "maximum": 114.30000000000004,
+            "median": -28.19999999999999
+          }
+        },
+        "22_turning_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 2.367272727272728,
+            "ci95": [
+              0.9463636363636383,
+              4.499090909090911
+            ],
+            "wins": 0,
+            "minimum": 0.7090909090909108,
+            "maximum": 6.472727272727276,
+            "median": 1.577272727272728
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 36.44,
+            "ci95": [
+              11.6,
+              67.93999999999998
+            ],
+            "wins": 0,
+            "minimum": 0.6000000000000227,
+            "maximum": 94.5,
+            "median": 30.900000000000034
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 15.640000000000015,
+            "ci95": [
+              -2.6399999999999864,
+              36.040000000000006
+            ],
+            "wins": 1,
+            "minimum": -11.799999999999983,
+            "maximum": 47.900000000000006,
+            "median": 5.600000000000023
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 45.08000000000002,
+            "ci95": [
+              20.840000000000025,
+              83.32000000000001
+            ],
+            "wins": 0,
+            "minimum": 16.20000000000001,
+            "maximum": 119.19999999999999,
+            "median": 31.000000000000057
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 46.76000000000001,
+            "ci95": [
+              20.840000000000025,
+              84.16
+            ],
+            "wins": 0,
+            "minimum": 16.20000000000001,
+            "maximum": 119.19999999999999,
+            "median": 31.000000000000057
+          }
+        },
+        "22_turning_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 0.9218181818181804,
+            "ci95": [
+              0.40818181818181853,
+              1.4445454545454504
+            ],
+            "wins": 0,
+            "minimum": 0.05000000000000071,
+            "maximum": 1.8863636363636296,
+            "median": 0.7818181818181813
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 25.21999999999999,
+            "ci95": [
+              4.880000000000007,
+              54.77999999999997
+            ],
+            "wins": 1,
+            "minimum": -0.39999999999997726,
+            "maximum": 83.49999999999994,
+            "median": 13.199999999999989
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -4.940000000000003,
+            "ci95": [
+              -24.080000000000005,
+              7.1200000000000045
+            ],
+            "wins": 1,
+            "minimum": -42.0,
+            "maximum": 11.200000000000017,
+            "median": 1.4999999999999716
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 17.679999999999993,
+            "ci95": [
+              8.559999999999999,
+              27.15999999999999
+            ],
+            "wins": 0,
+            "minimum": 1.5999999999999943,
+            "maximum": 34.099999999999994,
+            "median": 19.199999999999996
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 24.179999999999993,
+            "ci95": [
+              9.759999999999998,
+              39.35999999999999
+            ],
+            "wins": 0,
+            "minimum": 1.5999999999999943,
+            "maximum": 52.79999999999998,
+            "median": 19.199999999999996
+          }
+        },
+        "44_straight_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -9.138181818181822,
+            "ci95": [
+              -14.281363636363642,
+              -3.363636363636364
+            ],
+            "wins": 4,
+            "minimum": -15.113636363636367,
+            "maximum": 1.086363636363636,
+            "median": -12.220454545454551
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -236.94000000000005,
+            "ci95": [
+              -380.6000000000001,
+              -61.30000000000009
+            ],
+            "wins": 4,
+            "minimum": -402.10000000000014,
+            "maximum": 77.89999999999986,
+            "median": -346.0
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -165.13999999999996,
+            "ci95": [
+              -247.77999999999992,
+              -82.49999999999997
+            ],
+            "wins": 5,
+            "minimum": -262.9,
+            "maximum": -30.100000000000023,
+            "median": -191.69999999999993
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -245.31999999999994,
+            "ci95": [
+              -372.2199999999999,
+              -112.83999999999992
+            ],
+            "wins": 4,
+            "minimum": -444.6999999999998,
+            "maximum": 8.300000000000068,
+            "median": -319.89999999999986
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -380.29999999999995,
+            "ci95": [
+              -577.22,
+              -151.77999999999983
+            ],
+            "wins": 4,
+            "minimum": -601.1999999999998,
+            "maximum": 16.300000000000182,
+            "median": -536.2999999999998
+          }
+        },
+        "44_straight_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -14.280454545454543,
+            "ci95": [
+              -22.41772727272727,
+              -6.143181818181818
+            ],
+            "wins": 5,
+            "minimum": -26.845454545454537,
+            "maximum": -2.806818181818187,
+            "median": -9.143181818181823
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -346.96,
+            "ci95": [
+              -587.8799999999999,
+              -124.30000000000004
+            ],
+            "wins": 5,
+            "minimum": -729.5,
+            "maximum": -75.70000000000005,
+            "median": -178.70000000000005
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -281.38000000000005,
+            "ci95": [
+              -418.46000000000004,
+              -146.00000000000006
+            ],
+            "wins": 5,
+            "minimum": -478.4,
+            "maximum": -47.80000000000007,
+            "median": -223.60000000000002
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -366.21999999999997,
+            "ci95": [
+              -626.8,
+              -105.64000000000001
+            ],
+            "wins": 5,
+            "minimum": -763.1,
+            "maximum": -70.70000000000005,
+            "median": -158.20000000000005
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -546.84,
+            "ci95": [
+              -876.28,
+              -218.48000000000008
+            ],
+            "wins": 5,
+            "minimum": -1069.6,
+            "maximum": -103.00000000000011,
+            "median": -315.0
+          }
+        },
+        "44_turning_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -6.483636363636366,
+            "ci95": [
+              -16.805000000000003,
+              1.9059090909090912
+            ],
+            "wins": 2,
+            "minimum": -24.01136363636364,
+            "maximum": 2.077272727272735,
+            "median": 1.5068181818181756
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -144.75999999999993,
+            "ci95": [
+              -387.5399999999999,
+              64.06000000000009
+            ],
+            "wins": 2,
+            "minimum": -547.8,
+            "maximum": 82.40000000000009,
+            "median": 35.899999999999864
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -140.51999999999998,
+            "ci95": [
+              -351.88,
+              24.08000000000004
+            ],
+            "wins": 2,
+            "minimum": -508.70000000000005,
+            "maximum": 30.40000000000009,
+            "median": 9.000000000000114
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -166.64,
+            "ci95": [
+              -413.67999999999995,
+              63.73999999999997
+            ],
+            "wins": 2,
+            "minimum": -550.3999999999999,
+            "maximum": 117.49999999999994,
+            "median": 16.899999999999977
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -263.0200000000001,
+            "ci95": [
+              -682.2400000000001,
+              67.77999999999994
+            ],
+            "wins": 2,
+            "minimum": -982.5000000000002,
+            "maximum": 72.79999999999995,
+            "median": 58.29999999999984
+          }
+        },
+        "44_turning_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -1.9404545454545457,
+            "ci95": [
+              -6.8081818181818194,
+              2.274545454545456
+            ],
+            "wins": 2,
+            "minimum": -9.606818181818184,
+            "maximum": 4.147727272727273,
+            "median": 0.9772727272727266
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -41.83999999999996,
+            "ci95": [
+              -191.65999999999994,
+              101.06000000000003
+            ],
+            "wins": 3,
+            "minimum": -314.5999999999999,
+            "maximum": 131.20000000000005,
+            "median": -3.099999999999909
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -43.539999999999985,
+            "ci95": [
+              -110.67999999999998,
+              23.6
+            ],
+            "wins": 3,
+            "minimum": -130.19999999999993,
+            "maximum": 51.299999999999955,
+            "median": -76.79999999999995
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -56.32000000000001,
+            "ci95": [
+              -199.48000000000008,
+              86.84000000000006
+            ],
+            "wins": 3,
+            "minimum": -305.0,
+            "maximum": 136.60000000000002,
+            "median": -32.799999999999955
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -89.84,
+            "ci95": [
+              -296.8800000000002,
+              89.58000000000011
+            ],
+            "wins": 2,
+            "minimum": -424.4000000000001,
+            "maximum": 156.30000000000018,
+            "median": 32.5
+          }
+        }
+      }
+    },
+    "NCS minus R1-C": {
+      "pairs": [
+        {
+          "seed": 93000,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 0.17727272727273302,
+          "cav_s": 3.7000000000000455,
+          "hdv_s": 0.19999999999998863,
+          "entrance_s": 1.3000000000000114,
+          "approach_queue_s": 1.3000000000000114
+        },
+        {
+          "seed": 93001,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 0.26818181818181586,
+          "cav_s": 4.399999999999977,
+          "hdv_s": 1.5000000000000284,
+          "entrance_s": 2.5999999999999943,
+          "approach_queue_s": 5.5
+        },
+        {
+          "seed": 93002,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 4.195454545454545,
+          "cav_s": 51.69999999999999,
+          "hdv_s": 40.60000000000002,
+          "entrance_s": 75.29999999999998,
+          "approach_queue_s": 75.29999999999998
+        },
+        {
+          "seed": 93003,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 0.10909090909090935,
+          "cav_s": 2.0,
+          "hdv_s": 0.4000000000000057,
+          "entrance_s": 0.5,
+          "approach_queue_s": 0.5
+        },
+        {
+          "seed": 93004,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 2.154545454545456,
+          "cav_s": 24.399999999999977,
+          "hdv_s": 23.0,
+          "entrance_s": 54.69999999999999,
+          "approach_queue_s": 39.299999999999955
+        },
+        {
+          "seed": 93005,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 0.2454545454545496,
+          "cav_s": 3.599999999999909,
+          "hdv_s": 1.8000000000000114,
+          "entrance_s": 2.8000000000000114,
+          "approach_queue_s": 3.3000000000000114
+        },
+        {
+          "seed": 93006,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -1.0227272727272698,
+          "cav_s": -17.599999999999966,
+          "hdv_s": -4.899999999999977,
+          "entrance_s": -26.200000000000017,
+          "approach_queue_s": -26.900000000000006
+        },
+        {
+          "seed": 93007,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 0.1272727272727252,
+          "cav_s": 2.7000000000000455,
+          "hdv_s": 0.0999999999999659,
+          "entrance_s": 0.39999999999997726,
+          "approach_queue_s": 0.39999999999997726
+        },
+        {
+          "seed": 93008,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 2.2090909090909108,
+          "cav_s": 33.200000000000045,
+          "hdv_s": 15.399999999999977,
+          "entrance_s": 44.50000000000006,
+          "approach_queue_s": 44.50000000000006
+        },
+        {
+          "seed": 93009,
+          "count": 22,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -1.40909090909091,
+          "cav_s": -9.600000000000023,
+          "hdv_s": -21.399999999999977,
+          "entrance_s": -26.599999999999994,
+          "approach_queue_s": -26.599999999999994
+        },
+        {
+          "seed": 93010,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.1227272727272748,
+          "cav_s": 1.900000000000034,
+          "hdv_s": 0.8000000000000398,
+          "entrance_s": 0.10000000000000142,
+          "approach_queue_s": 0.10000000000000142
+        },
+        {
+          "seed": 93011,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.35454545454545183,
+          "cav_s": 5.199999999999989,
+          "hdv_s": 2.6000000000000227,
+          "entrance_s": 3.6000000000000227,
+          "approach_queue_s": 4.100000000000023
+        },
+        {
+          "seed": 93012,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.18181818181817988,
+          "cav_s": 3.5,
+          "hdv_s": 0.5,
+          "entrance_s": 1.6000000000000227,
+          "approach_queue_s": 1.6000000000000227
+        },
+        {
+          "seed": 93013,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 1.0272727272727273,
+          "cav_s": 7.600000000000023,
+          "hdv_s": 15.000000000000028,
+          "entrance_s": 19.90000000000002,
+          "approach_queue_s": 19.90000000000002
+        },
+        {
+          "seed": 93014,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.18181818181818699,
+          "cav_s": 3.1999999999999886,
+          "hdv_s": 0.8000000000000114,
+          "entrance_s": 0.09999999999998721,
+          "approach_queue_s": 0.09999999999998721
+        },
+        {
+          "seed": 93015,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.3181818181818237,
+          "cav_s": 6.2000000000000455,
+          "hdv_s": 0.799999999999983,
+          "entrance_s": 2.3000000000000114,
+          "approach_queue_s": 2.3000000000000114
+        },
+        {
+          "seed": 93016,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.19545454545454888,
+          "cav_s": 3.900000000000034,
+          "hdv_s": 0.39999999999997726,
+          "entrance_s": 0.799999999999983,
+          "approach_queue_s": 0.799999999999983
+        },
+        {
+          "seed": 93017,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.009090909090904375,
+          "cav_s": 7.7999999999999545,
+          "hdv_s": -7.600000000000023,
+          "entrance_s": 0.6999999999999886,
+          "approach_queue_s": 0.6999999999999886
+        },
+        {
+          "seed": 93018,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.9499999999999993,
+          "cav_s": 18.000000000000057,
+          "hdv_s": 2.9000000000000057,
+          "entrance_s": 21.799999999999997,
+          "approach_queue_s": 21.799999999999997
+        },
+        {
+          "seed": 93019,
+          "count": 22,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 0.18181818181818343,
+          "cav_s": 3.5,
+          "hdv_s": 0.5,
+          "entrance_s": 0.0,
+          "approach_queue_s": 0.0
+        },
+        {
+          "seed": 93020,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 2.311363636363623,
+          "cav_s": 48.299999999999955,
+          "hdv_s": 53.40000000000009,
+          "entrance_s": 63.30000000000018,
+          "approach_queue_s": 68.60000000000036
+        },
+        {
+          "seed": 93021,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 0.29318181818180733,
+          "cav_s": 8.299999999999955,
+          "hdv_s": 4.600000000000136,
+          "entrance_s": 3.3999999999998636,
+          "approach_queue_s": 7.899999999999636
+        },
+        {
+          "seed": 93022,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 2.6795454545454547,
+          "cav_s": 49.600000000000136,
+          "hdv_s": 68.30000000000007,
+          "entrance_s": 91.10000000000002,
+          "approach_queue_s": 70.10000000000014
+        },
+        {
+          "seed": 93023,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": 0.9068181818181813,
+          "cav_s": 31.90000000000009,
+          "hdv_s": 8.0,
+          "entrance_s": 15.100000000000023,
+          "approach_queue_s": 31.40000000000009
+        },
+        {
+          "seed": 93024,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.0,
+          "team_per_vehicle": -0.2204545454545368,
+          "cav_s": -2.3999999999998636,
+          "hdv_s": -7.2999999999999545,
+          "entrance_s": -8.800000000000068,
+          "approach_queue_s": -14.800000000000182
+        },
+        {
+          "seed": 93025,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -4.790909090909082,
+          "cav_s": -96.79999999999995,
+          "hdv_s": -114.0,
+          "entrance_s": -173.4000000000001,
+          "approach_queue_s": -191.30000000000018
+        },
+        {
+          "seed": 93026,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 6.172727272727286,
+          "cav_s": 171.0,
+          "hdv_s": 100.59999999999991,
+          "entrance_s": 195.70000000000005,
+          "approach_queue_s": 286.39999999999964
+        },
+        {
+          "seed": 93027,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 5.963636363636368,
+          "cav_s": 180.9000000000001,
+          "hdv_s": 81.5,
+          "entrance_s": 169.5999999999999,
+          "approach_queue_s": 218.79999999999973
+        },
+        {
+          "seed": 93028,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": 0.11363636363635976,
+          "cav_s": -2.6000000000001364,
+          "hdv_s": 7.599999999999909,
+          "entrance_s": 2.8999999999999773,
+          "approach_queue_s": 3.7000000000000455
+        },
+        {
+          "seed": 93029,
+          "count": 44,
+          "mix": "straight",
+          "tau": 1.3,
+          "team_per_vehicle": -10.997727272727275,
+          "cav_s": -276.60000000000014,
+          "hdv_s": -207.30000000000018,
+          "entrance_s": -263.79999999999995,
+          "approach_queue_s": -460.9000000000001
+        },
+        {
+          "seed": 93030,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 4.218181818181826,
+          "cav_s": 141.89999999999998,
+          "hdv_s": 43.700000000000045,
+          "entrance_s": 156.89999999999992,
+          "approach_queue_s": 175.5
+        },
+        {
+          "seed": 93031,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": -11.17727272727273,
+          "cav_s": -271.70000000000005,
+          "hdv_s": -220.10000000000002,
+          "entrance_s": -305.1,
+          "approach_queue_s": -435.0
+        },
+        {
+          "seed": 93032,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": -8.581818181818193,
+          "cav_s": -186.79999999999995,
+          "hdv_s": -190.79999999999995,
+          "entrance_s": -223.39999999999986,
+          "approach_queue_s": -378.5
+        },
+        {
+          "seed": 93033,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.32727272727272805,
+          "cav_s": 10.200000000000045,
+          "hdv_s": 4.199999999999932,
+          "entrance_s": 6.400000000000091,
+          "approach_queue_s": 8.300000000000068
+        },
+        {
+          "seed": 93034,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.0,
+          "team_per_vehicle": 0.8454545454545439,
+          "cav_s": 22.5,
+          "hdv_s": 14.700000000000045,
+          "entrance_s": 12.600000000000023,
+          "approach_queue_s": 25.600000000000023
+        },
+        {
+          "seed": 93035,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -2.722727272727276,
+          "cav_s": -102.59999999999991,
+          "hdv_s": -17.199999999999932,
+          "entrance_s": -87.40000000000009,
+          "approach_queue_s": -139.00000000000023
+        },
+        {
+          "seed": 93036,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": 1.3068181818181799,
+          "cav_s": -1.2999999999999545,
+          "hdv_s": 58.80000000000007,
+          "entrance_s": 80.0,
+          "approach_queue_s": 28.09999999999991
+        },
+        {
+          "seed": 93037,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -3.0045454545454575,
+          "cav_s": -79.69999999999982,
+          "hdv_s": -52.5,
+          "entrance_s": -78.39999999999998,
+          "approach_queue_s": -115.09999999999991
+        },
+        {
+          "seed": 93038,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -1.5227272727272663,
+          "cav_s": -30.399999999999864,
+          "hdv_s": -36.59999999999991,
+          "entrance_s": -48.59999999999991,
+          "approach_queue_s": -70.19999999999993
+        },
+        {
+          "seed": 93039,
+          "count": 44,
+          "mix": "turning",
+          "tau": 1.3,
+          "team_per_vehicle": -1.047727272727272,
+          "cav_s": -44.40000000000009,
+          "hdv_s": -1.6999999999999318,
+          "entrance_s": -30.399999999999977,
+          "approach_queue_s": -63.299999999999955
+        }
+      ],
+      "groups": {
+        "all": {
+          "team_per_vehicle": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -0.20874999999999957,
+            "ci95": [
+              -1.2366477272727283,
+              0.7889772727272734
+            ],
+            "wins": 11,
+            "minimum": -11.17727272727273,
+            "maximum": 6.172727272727286,
+            "median": 0.18863636363636793
+          },
+          "cav_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -6.784999999999984,
+            "ci95": [
+              -32.61999999999999,
+              18.030000000000005
+            ],
+            "wins": 13,
+            "minimum": -276.60000000000014,
+            "maximum": 180.9000000000001,
+            "median": 3.6499999999999773
+          },
+          "hdv_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -8.21749999999999,
+            "ci95": [
+              -27.059999999999995,
+              9.837500000000013
+            ],
+            "wins": 12,
+            "minimum": -220.10000000000002,
+            "maximum": 100.59999999999991,
+            "median": 0.8000000000000256
+          },
+          "entrance_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -6.052499999999996,
+            "ci95": [
+              -34.6225,
+              22.160000000000004
+            ],
+            "wins": 11,
+            "minimum": -305.1,
+            "maximum": 195.70000000000005,
+            "median": 1.950000000000017
+          },
+          "approach_queue_s": {
+            "total_pairs": 40,
+            "available_pairs": 40,
+            "mean": -19.39250000000002,
+            "ci95": [
+              -60.82500000000002,
+              20.284999999999958
+            ],
+            "wins": 11,
+            "minimum": -460.9000000000001,
+            "maximum": 286.39999999999964,
+            "median": 1.950000000000017
+          }
+        },
+        "high_straight": {
+          "team_per_vehicle": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": 0.24318181818181872,
+            "ci95": [
+              -2.7395454545454583,
+              3.0197727272727284
+            ],
+            "wins": 3,
+            "minimum": -10.997727272727275,
+            "maximum": 6.172727272727286,
+            "median": 0.5999999999999943
+          },
+          "cav_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": 11.160000000000014,
+            "ci95": [
+              -65.72,
+              83.56000000000002
+            ],
+            "wins": 4,
+            "minimum": -276.60000000000014,
+            "maximum": 180.9000000000001,
+            "median": 20.100000000000023
+          },
+          "hdv_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": -0.46000000000000085,
+            "ci95": [
+              -55.400000000000006,
+              50.01
+            ],
+            "wins": 3,
+            "minimum": -207.30000000000018,
+            "maximum": 100.59999999999991,
+            "median": 7.7999999999999545
+          },
+          "entrance_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": 9.509999999999993,
+            "ci95": [
+              -71.91000000000003,
+              89.37000000000002
+            ],
+            "wins": 3,
+            "minimum": -263.79999999999995,
+            "maximum": 195.70000000000005,
+            "median": 9.249999999999943
+          },
+          "approach_queue_s": {
+            "total_pairs": 10,
+            "available_pairs": 10,
+            "mean": 1.9899999999999167,
+            "ci95": [
+              -121.62000000000002,
+              116.20999999999992
+            ],
+            "wins": 3,
+            "minimum": -460.9000000000001,
+            "maximum": 286.39999999999964,
+            "median": 19.649999999999864
+          }
+        },
+        "22_straight_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 1.380909090909092,
+            "ci95": [
+              0.16818181818182013,
+              2.9709090909090916
+            ],
+            "wins": 0,
+            "minimum": 0.10909090909090935,
+            "maximum": 4.195454545454545,
+            "median": 0.26818181818181586
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 17.24,
+            "ci95": [
+              3.1600000000000135,
+              36.29999999999999
+            ],
+            "wins": 0,
+            "minimum": 2.0,
+            "maximum": 51.69999999999999,
+            "median": 4.399999999999977
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 13.14000000000001,
+            "ci95": [
+              0.5400000000000034,
+              29.040000000000013
+            ],
+            "wins": 0,
+            "minimum": 0.19999999999998863,
+            "maximum": 40.60000000000002,
+            "median": 1.5000000000000284
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 26.879999999999995,
+            "ci95": [
+              1.2400000000000033,
+              56.379999999999995
+            ],
+            "wins": 0,
+            "minimum": 0.5,
+            "maximum": 75.29999999999998,
+            "median": 2.5999999999999943
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 24.37999999999999,
+            "ci95": [
+              1.8200000000000045,
+              53.299999999999976
+            ],
+            "wins": 0,
+            "minimum": 0.5,
+            "maximum": 75.29999999999998,
+            "median": 5.5
+          }
+        },
+        "22_straight_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 0.030000000000001137,
+            "ci95": [
+              -1.00090909090909,
+              1.1700000000000024
+            ],
+            "wins": 2,
+            "minimum": -1.40909090909091,
+            "maximum": 2.2090909090909108,
+            "median": 0.1272727272727252
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 2.460000000000002,
+            "ci95": [
+              -11.200000000000012,
+              18.720000000000006
+            ],
+            "wins": 2,
+            "minimum": -17.599999999999966,
+            "maximum": 33.200000000000045,
+            "median": 2.7000000000000455
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -1.8,
+            "ci95": [
+              -12.8,
+              8.619999999999994
+            ],
+            "wins": 2,
+            "minimum": -21.399999999999977,
+            "maximum": 15.399999999999977,
+            "median": 0.0999999999999659
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -1.0199999999999931,
+            "ci95": [
+              -21.04000000000001,
+              22.02000000000003
+            ],
+            "wins": 2,
+            "minimum": -26.599999999999994,
+            "maximum": 44.50000000000006,
+            "median": 0.39999999999997726
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -1.059999999999991,
+            "ci95": [
+              -21.320000000000004,
+              22.04000000000004
+            ],
+            "wins": 2,
+            "minimum": -26.900000000000006,
+            "maximum": 44.50000000000006,
+            "median": 0.39999999999997726
+          }
+        },
+        "22_turning_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 0.37363636363636415,
+            "ci95": [
+              0.15818181818181926,
+              0.7118181818181817
+            ],
+            "wins": 0,
+            "minimum": 0.1227272727272748,
+            "maximum": 1.0272727272727273,
+            "median": 0.18181818181818699
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 4.2800000000000065,
+            "ci95": [
+              2.740000000000009,
+              6.160000000000002
+            ],
+            "wins": 0,
+            "minimum": 1.900000000000034,
+            "maximum": 7.600000000000023,
+            "median": 3.5
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 3.9400000000000204,
+            "ci95": [
+              0.6800000000000125,
+              9.620000000000022
+            ],
+            "wins": 0,
+            "minimum": 0.5,
+            "maximum": 15.000000000000028,
+            "median": 0.8000000000000398
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 5.060000000000011,
+            "ci95": [
+              0.4,
+              12.680000000000014
+            ],
+            "wins": 0,
+            "minimum": 0.09999999999998721,
+            "maximum": 19.90000000000002,
+            "median": 1.6000000000000227
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 5.160000000000011,
+            "ci95": [
+              0.4,
+              12.780000000000014
+            ],
+            "wins": 0,
+            "minimum": 0.09999999999998721,
+            "maximum": 19.90000000000002,
+            "median": 1.6000000000000227
+          }
+        },
+        "22_turning_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 0.33090909090909193,
+            "ci95": [
+              0.10818181818181713,
+              0.6481818181818191
+            ],
+            "wins": 0,
+            "minimum": 0.009090909090904375,
+            "maximum": 0.9499999999999993,
+            "median": 0.19545454545454888
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 7.8800000000000185,
+            "ci95": [
+              4.200000000000022,
+              13.140000000000033
+            ],
+            "wins": 0,
+            "minimum": 3.5,
+            "maximum": 18.000000000000057,
+            "median": 6.2000000000000455
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -0.6000000000000114,
+            "ci95": [
+              -4.300000000000017,
+              1.9199999999999988
+            ],
+            "wins": 1,
+            "minimum": -7.600000000000023,
+            "maximum": 2.9000000000000057,
+            "median": 0.5
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 5.119999999999996,
+            "ci95": [
+              0.43999999999999206,
+              13.540000000000001
+            ],
+            "wins": 0,
+            "minimum": 0.0,
+            "maximum": 21.799999999999997,
+            "median": 0.799999999999983
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 5.119999999999996,
+            "ci95": [
+              0.43999999999999206,
+              13.540000000000001
+            ],
+            "wins": 0,
+            "minimum": 0.0,
+            "maximum": 21.799999999999997,
+            "median": 0.799999999999983
+          }
+        },
+        "44_straight_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 1.194090909090906,
+            "ci95": [
+              0.21045454545454448,
+              2.1777272727272674
+            ],
+            "wins": 1,
+            "minimum": -0.2204545454545368,
+            "maximum": 2.6795454545454547,
+            "median": 0.9068181818181813
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 27.140000000000054,
+            "ci95": [
+              8.740000000000055,
+              45.540000000000056
+            ],
+            "wins": 1,
+            "minimum": -2.3999999999998636,
+            "maximum": 49.600000000000136,
+            "median": 31.90000000000009
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 25.40000000000007,
+            "ci95": [
+              0.5200000000000727,
+              52.580000000000084
+            ],
+            "wins": 1,
+            "minimum": -7.2999999999999545,
+            "maximum": 68.30000000000007,
+            "median": 8.0
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 32.82000000000001,
+            "ci95": [
+              0.8599999999999227,
+              68.00000000000003
+            ],
+            "wins": 1,
+            "minimum": -8.800000000000068,
+            "maximum": 91.10000000000002,
+            "median": 15.100000000000023
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": 32.64000000000001,
+            "ci95": [
+              3.5199999999997997,
+              61.76000000000022
+            ],
+            "wins": 1,
+            "minimum": -14.800000000000182,
+            "maximum": 70.10000000000014,
+            "median": 31.40000000000009
+          }
+        },
+        "44_straight_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -0.7077272727272685,
+            "ci95": [
+              -6.3640909090909075,
+              4.877272727272734
+            ],
+            "wins": 2,
+            "minimum": -10.997727272727275,
+            "maximum": 6.172727272727286,
+            "median": 0.11363636363635976
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -4.820000000000027,
+            "ci95": [
+              -151.12000000000006,
+              140.24
+            ],
+            "wins": 3,
+            "minimum": -276.60000000000014,
+            "maximum": 180.9000000000001,
+            "median": -2.6000000000001364
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -26.32000000000007,
+            "ci95": [
+              -130.8800000000001,
+              74.35999999999994
+            ],
+            "wins": 2,
+            "minimum": -207.30000000000018,
+            "maximum": 100.59999999999991,
+            "median": 7.599999999999909
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -13.800000000000022,
+            "ci95": [
+              -174.3,
+              146.7
+            ],
+            "wins": 2,
+            "minimum": -263.79999999999995,
+            "maximum": 195.70000000000005,
+            "median": 2.8999999999999773
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -28.660000000000174,
+            "ci95": [
+              -271.04000000000013,
+              202.81999999999977
+            ],
+            "wins": 2,
+            "minimum": -460.9000000000001,
+            "maximum": 286.39999999999964,
+            "median": 3.7000000000000455
+          }
+        },
+        "44_turning_1.0": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -2.873636363636365,
+            "ci95": [
+              -8.253636363636367,
+              2.0909090909090935
+            ],
+            "wins": 2,
+            "minimum": -11.17727272727273,
+            "maximum": 4.218181818181826,
+            "median": 0.32727272727272805
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -56.779999999999994,
+            "ci95": [
+              -195.88000000000002,
+              67.8
+            ],
+            "wins": 2,
+            "minimum": -271.70000000000005,
+            "maximum": 141.89999999999998,
+            "median": 10.200000000000045
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -69.66,
+            "ci95": [
+              -167.28,
+              24.200000000000024
+            ],
+            "wins": 2,
+            "minimum": -220.10000000000002,
+            "maximum": 43.700000000000045,
+            "median": 4.199999999999932
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -70.51999999999997,
+            "ci95": [
+              -225.21999999999997,
+              69.08
+            ],
+            "wins": 2,
+            "minimum": -305.1,
+            "maximum": 156.89999999999992,
+            "median": 6.400000000000091
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -120.81999999999998,
+            "ci95": [
+              -331.58000000000004,
+              82.10000000000002
+            ],
+            "wins": 2,
+            "minimum": -435.0,
+            "maximum": 175.5,
+            "median": 8.300000000000068
+          }
+        },
+        "44_turning_1.3": {
+          "team_per_vehicle": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -1.3981818181818184,
+            "ci95": [
+              -2.5954545454545466,
+              0.029999999999998295
+            ],
+            "wins": 4,
+            "minimum": -3.0045454545454575,
+            "maximum": 1.3068181818181799,
+            "median": -1.5227272727272663
+          },
+          "cav_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -51.67999999999993,
+            "ci95": [
+              -83.57999999999988,
+              -21.559999999999945
+            ],
+            "wins": 5,
+            "minimum": -102.59999999999991,
+            "maximum": -1.2999999999999545,
+            "median": -44.40000000000009
+          },
+          "hdv_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -9.839999999999941,
+            "ci95": [
+              -39.15999999999997,
+              27.620000000000072
+            ],
+            "wins": 4,
+            "minimum": -52.5,
+            "maximum": 58.80000000000007,
+            "median": -17.199999999999932
+          },
+          "entrance_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -32.959999999999994,
+            "ci95": [
+              -76.04,
+              26.24000000000001
+            ],
+            "wins": 4,
+            "minimum": -87.40000000000009,
+            "maximum": 80.0,
+            "median": -48.59999999999991
+          },
+          "approach_queue_s": {
+            "total_pairs": 5,
+            "available_pairs": 5,
+            "mean": -71.90000000000002,
+            "ci95": [
+              -119.08000000000011,
+              -18.82000000000003
+            ],
+            "wins": 4,
+            "minimum": -139.00000000000023,
+            "maximum": 28.09999999999991,
+            "median": -70.19999999999993
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "sumo": "1.27.1",
+  "step_s": 0.1,
+  "methods": [
+    "R0",
+    "R1-C",
+    "R1",
+    "QPA-v2"
+  ],
+  "vehicle_counts": [
+    22,
+    44
+  ],
+  "route_mixes": {
+    "straight": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "turning": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  "hdv_tau_s": [
+    1,
+    1.3
+  ],
+  "repeats_per_cell": 5,
+  "cohorts": {
+    "Discovery": [
+      91000,
+      91039
+    ],
+    "Confirmation": [
+      92000,
+      92039
+    ]
+  },
+  "cav_share": "7/11",
+  "depart_window_s": [
+    0,
+    59.9
+  ],
+  "horizon_after_last_planned_departure_s": 120,
+  "speedMode": 31,
+  "laneChangeMode": 0,
+  "command_acceleration_mps2": [
+    -5,
+    3
+  ],
+  "command_jerk_mps3": 10,
+  "gate_distance_m": 15,
+  "gate_buffer_m": 2,
+  "gate_envelope_decel_mps2": 2.5,
+  "neighbor_range_m": 50,
+  "priority_arrival_s": 1.5,
+  "queue_speed_mps": 0.5,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 2701,
+  "bootstrap_sorted_indices": [
+    249,
+    9749
+  ],
+  "weighting": "equal configurations; paired methods within task; independent resampling across demand cells",
+  "qpa_status": "holding execution revised on discovery; frozen for confirmation; discovery comparison exploratory",
+  "secondary_analyses": "demand contrast, task influence and planned exposure designed after both cohorts were inspected"
+}
