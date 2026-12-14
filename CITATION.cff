@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Queueing and Execution Effects of Conflict-Aware Speed Gating at Mixed-Traffic Intersections"
+message: "If you use this software, please cite it as below."
+type: software
+version: 1.0.0
+license: MIT
+abstract: "Reproduction package for the journal study: SUMO 1.27.1 intersection network, longitudinal controllers, paired traffic plans, nested CAV penetration assignments, experimental outcomes, statistical analysis scripts and command-motion audit data."
+authors:
+  - given-names: Fanke
+    family-names: Qiu
+  - given-names: Tao
+    family-names: Yue
+  - given-names: Yue
+    family-names: Wang
+  - given-names: Na
+    family-names: Liu
+  - given-names: Yuzhao
+    family-names: Zhang
+keywords:
+  - traffic simulation
+  - connected and automated vehicles
+  - reproduction package
